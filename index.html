@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Web Course Test</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Главное меню -->
+  <div id="menu" class="menu-wrapper">
+    <div class="menu-card">
+
+      <h1>Web Course Test</h1>
+      <p class="authors">Куиз</p>
+
+      <div class="levels">
+
+        <button class="level-card" onclick="startLevel(1)">
+          <div class="level-left">
+            <span class="dot green"></span>
+            <span>Level 1</span>
+          </div>
+          <span class="badge">40 questions</span>
+        </button>
+
+        <button class="level-card" onclick="startLevel(2)">
+          <div class="level-left">
+            <span class="dot yellow"></span>
+            <span>Level 2</span>
+          </div>
+          <span class="badge">40 questions</span>
+        </button>
+
+        <button class="level-card" onclick="startLevel(3)">
+          <div class="level-left">
+            <span class="dot orange"></span>
+            <span>Level 3</span>
+          </div>
+          <span class="badge">40 questions</span>
+        </button>
+
+        <button class="level-card" onclick="startLevel(4)">
+          <div class="level-left">
+            <span class="dot red"></span>
+            <span>Level 4</span>
+          </div>
+          <span class="badge">30 questions</span>
+        </button>
+
+        <button class="level-card special" onclick="startFast()">
+          <div class="level-left">
+            <span class="emoji">⚡</span>
+            <span>Fast</span>
+          </div>
+          <span class="badge blue-badge">40 random</span>
+        </button>
+
+        <button class="level-card special" onclick="startFull()">
+          <div class="level-left">
+            <span class="emoji">🏆</span>
+            <span>Full</span>
+          </div>
+          <span class="badge blue-badge">150 questions</span>
+        </button>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Блок теста -->
+  <div id="quiz" class="quiz-wrapper">
+    <div class="quiz-card">
+
+      <button class="back-btn" onclick="goBackToMenu()">← Back to levels</button>
+
+      <div id="quizTitle" class="quiz-title"></div>
+
+      <div class="progress-box">
+        <div id="counter" class="counter"></div>
+        <div id="scoreBox" class="score-box"></div>
+      </div>
+
+      <div class="progress-line">
+        <div id="progressFill" class="progress-fill"></div>
+      </div>
+
+      <div id="question" class="question"></div>
+
+      <div id="answers" class="answers"></div>
+
+      <div class="navigation-buttons">
+        <button id="prevBtn" class="prev-btn" onclick="previousQuestion()">Previous question</button>
+        <button id="nextBtn" class="next-btn" onclick="nextQuestion()">Next question</button>
+      </div>
+
+      <div id="result" class="result"></div>
+
+    </div>
+  </div>
+
+  <script src="questions.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>
